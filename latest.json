@@ -1,11 +1,11 @@
 {
   "refim": {
     "windows": {
-      "version": "0.4.4",
-      "url": "https://github.com/refim-org/releases/releases/download/v0.4.4/refim-windows-x64.zip",
-      "sha256": "54c0743eb42425bd8242962ebe675bfde75fadea1623742dd4da83ac1586a92a",
-      "signature": "0OpGDwdQ/YUuWKaxu6YLW1FnSCjMH3fHWHbIxTxtEvGs+c5kCoLmbOa5+jLXqRQn0MiRu9ATwoK9y0XM/LEgCw==",
-      "notes": "Refi now knows the local time, not just the date."
+      "version": "0.4.5",
+      "url": "https://github.com/refim-org/releases/releases/download/v0.4.5/refim-windows-x64.zip",
+      "sha256": "8ea44c8f5d34eacaf7e233329ea0142de65c265c6a5ef1786a36728e5f6a1ad1",
+      "signature": "6zSAW/Fw2cJ4m/H4X8HGgZkbZBuPkhXK6+YZbtHSmg6AQL5q4fjDbTyZmtFIXMNc6fC174Pq7ELJdK25dlX5CA==",
+      "notes": "Refi startet ohne die eigenen Claude-Skills des Nutzers – weniger Rauschen im Kontext; MCP-Server bleiben."
     },
     "macos": {
       "version": "0.4.1",
