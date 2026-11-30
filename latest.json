@@ -1,11 +1,11 @@
 {
   "refim": {
     "windows": {
-      "version": "0.4.6",
-      "url": "https://github.com/refim-org/releases/releases/download/v0.4.6/refim-windows-x64.zip",
-      "sha256": "a27a68c5a1f3af2083dd7372a3fe3c76136cc55be21bebc53310a55594971a88",
-      "signature": "BEwU0tO6+XMX9xul0fRho9bHZ7fyVgxm7FTtV0aBNyoqL2oGSqtgTbzGwXq308rdfPLH8GSdYGiZbdwZkjRKDA==",
-      "notes": "Ein Gespräch zeigt jetzt jede Sitzung, die darin lief – etwa Check-in → Co-Design."
+      "version": "0.4.7",
+      "url": "https://github.com/refim-org/releases/releases/download/v0.4.7/refim-windows-x64.zip",
+      "sha256": "5927e9b378e5b9d76909f94d154af435fc068d2af56f241f54df16006658e683",
+      "signature": "SsCJJJnRM8dpgM2kUjbYQB++tsP1Q27SvsYZa47u2ev5TrmteQKJQBQhHWi73dVPBG2XqGrqA+HbOEJeDThKBA==",
+      "notes": ""
     },
     "macos": {
       "version": "0.4.1",
