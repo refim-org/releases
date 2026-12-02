@@ -1,11 +1,11 @@
 {
   "refim": {
     "windows": {
-      "version": "0.4.7",
-      "url": "https://github.com/refim-org/releases/releases/download/v0.4.7/refim-windows-x64.zip",
-      "sha256": "5927e9b378e5b9d76909f94d154af435fc068d2af56f241f54df16006658e683",
-      "signature": "SsCJJJnRM8dpgM2kUjbYQB++tsP1Q27SvsYZa47u2ev5TrmteQKJQBQhHWi73dVPBG2XqGrqA+HbOEJeDThKBA==",
-      "notes": ""
+      "version": "0.4.8",
+      "url": "https://github.com/refim-org/releases/releases/download/v0.4.8/refim-windows-x64.zip",
+      "sha256": "5d36fb02505721eeade7904acf4516bbaaccf957af381b2b99240009d444a802",
+      "signature": "sqgLRoN2H7H2uA5jWUFW9eIQNzeAuFiTq/U8PFqP/j1O1lHxvCFJPh/dEwSzdBZoqTDrvTBL/aSMz7Oe4WiDDA==",
+      "notes": "Before every answer, a checking agent looks for product facts without a source and sends Refi back to check them (Claude Code, method 0.2.2 and later)."
     },
     "macos": {
       "version": "0.4.7",
