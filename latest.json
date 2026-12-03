@@ -1,11 +1,11 @@
 {
   "refim": {
     "windows": {
-      "version": "0.4.8",
-      "url": "https://github.com/refim-org/releases/releases/download/v0.4.8/refim-windows-x64.zip",
-      "sha256": "5d36fb02505721eeade7904acf4516bbaaccf957af381b2b99240009d444a802",
-      "signature": "sqgLRoN2H7H2uA5jWUFW9eIQNzeAuFiTq/U8PFqP/j1O1lHxvCFJPh/dEwSzdBZoqTDrvTBL/aSMz7Oe4WiDDA==",
-      "notes": "Before every answer, a checking agent looks for product facts without a source and sends Refi back to check them (Claude Code, method 0.2.2 and later)."
+      "version": "0.4.9",
+      "url": "https://github.com/refim-org/releases/releases/download/v0.4.9/refim-windows-x64.zip",
+      "sha256": "e214199b2afbcb5e39ce01881f42a7166e2114914fcfc0aad3fdc2b7f6627562",
+      "signature": "9Kn/yqRk5+PJuTyGHBqJ6k/GEixJhkdEVafe4t1vXm3/ocGZ0MbSfygvxIXlXOPO9G04E7UxQyEFaIzuVw6qAg==",
+      "notes": "Refi's answers are checked by the app itself, for every AI tool; a new session starts from your record; links in the chat open in the browser."
     },
     "macos": {
       "version": "0.4.7",
