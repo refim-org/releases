@@ -1,11 +1,11 @@
 {
   "refim": {
     "windows": {
-      "version": "0.4.9",
-      "url": "https://github.com/refim-org/releases/releases/download/v0.4.9/refim-windows-x64.zip",
-      "sha256": "e214199b2afbcb5e39ce01881f42a7166e2114914fcfc0aad3fdc2b7f6627562",
-      "signature": "9Kn/yqRk5+PJuTyGHBqJ6k/GEixJhkdEVafe4t1vXm3/ocGZ0MbSfygvxIXlXOPO9G04E7UxQyEFaIzuVw6qAg==",
-      "notes": "Refi's answers are checked by the app itself, for every AI tool; a new session starts from your record; links in the chat open in the browser."
+      "version": "0.4.10",
+      "url": "https://github.com/refim-org/releases/releases/download/v0.4.10/refim-windows-x64.zip",
+      "sha256": "fc4d0356f898503d712bab041f0c5246779df80b6bac7f2fb342d4efa1fb45a0",
+      "signature": "14Ne9bDIo9m45ojZVgT+cKlTSMWJxPls7d6j4sNEGrJvjkxy7agiur050FuPoqykNbp+tcpCl0SxxplcPcBdDw==",
+      "notes": "A check-in now starts with what earlier check-ins taught Refi."
     },
     "macos": {
       "version": "0.4.7",
