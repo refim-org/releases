@@ -1,11 +1,11 @@
 {
   "refim": {
     "windows": {
-      "version": "0.4.10",
-      "url": "https://github.com/refim-org/releases/releases/download/v0.4.10/refim-windows-x64.zip",
-      "sha256": "fc4d0356f898503d712bab041f0c5246779df80b6bac7f2fb342d4efa1fb45a0",
-      "signature": "14Ne9bDIo9m45ojZVgT+cKlTSMWJxPls7d6j4sNEGrJvjkxy7agiur050FuPoqykNbp+tcpCl0SxxplcPcBdDw==",
-      "notes": "A check-in now starts with what earlier check-ins taught Refi."
+      "version": "0.4.11",
+      "url": "https://github.com/refim-org/releases/releases/download/v0.4.11/refim-windows-x64.zip",
+      "sha256": "6999a598a0738a33427533415e74782ae9691e010626db66e0226ea1d73dee90",
+      "signature": "aYNb2T9PUuU+/YfiJNhOwAqKjtDlyhXJChnCrPMg4lVRL8/V3eGz6MMmqZGUwpkdcdvmcLVE/ZrFOyCwFqc3DA==",
+      "notes": "Co-designs now start with what earlier co-designs taught Refi."
     },
     "macos": {
       "version": "0.4.7",
