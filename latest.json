@@ -8,11 +8,11 @@
       "notes": "Screenshots und Dateien im Chat: mit Strg+V einfügen oder über die Büroklammer anhängen."
     },
     "macos": {
-      "version": "0.4.7",
-      "url": "https://github.com/refim-org/releases/releases/download/v0.4.7/refim-macos.zip",
-      "sha256": "bb548233d9f2d48eb0cca6b969da6483549936210ffa16ae9736c464cbc3d249",
-      "signature": "1ELImHTkxXJLb91OaHRw6UbJ9unmsisZlfgALT6lLiiQo8o6X4c6vK+yBDLfwsIatdXG7NSePpfdylpNNdvNDw==",
-      "notes": "Refi kennt die Uhrzeit, ein Gespräch zeigt alle Sitzungen („Check-in → Co-Design“), Claude Code startet ohne deine fremden Skills. Kein Autostart mehr: Schließen beendet Refim."
+      "version": "0.4.12",
+      "url": "https://github.com/refim-org/releases/releases/download/v0.4.12/refim-macos.zip",
+      "sha256": "e0cb30c9d6da9bdc1ba520de982071f096637ce4f901ded12c82b1a1ae829880",
+      "signature": "3Hhue+abzox05Ryq14qkkdkBKTbR9KC846bKXgGkAd2B2yWVo+NaL2qL2rXSKXo9ix5Lz4HpIGFtPlFsYjLQAQ==",
+      "notes": "Screenshots und Dateien im Chat (⌘V oder Büroklammer). Refim prüft jede Antwort von Refi, und Check-ins und Co-Designs starten mit der Erfahrung aus früheren Gesprächen."
     }
   }
 }
