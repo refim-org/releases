@@ -1,11 +1,11 @@
 {
   "refim": {
     "windows": {
-      "version": "0.4.12",
-      "url": "https://github.com/refim-org/releases/releases/download/v0.4.12/refim-windows-x64.zip",
-      "sha256": "755fb1daffb7b68fba75a841ef12068a71544c5b743d9e230317efeb292ff082",
-      "signature": "5aXAWYErdxi7Nt9ZF6nhpxJO47xoA8Bknao5vuh1eRxfbUYGZQAwTKP3yw/gxfjEFEF3ZhXLDDOkly4xeaiuDg==",
-      "notes": "Screenshots und Dateien im Chat: mit Strg+V einfügen oder über die Büroklammer anhängen."
+      "version": "0.4.13",
+      "url": "https://github.com/refim-org/releases/releases/download/v0.4.13/refim-windows-x64.zip",
+      "sha256": "ed6323eca4a7252445f3715b52afeaccca6a63fa56192c1e30d687d2e21b2bd9",
+      "signature": "E/VhJJOmdUbvnTXBKmNcepWVfY4n/yis1F7whhU+kj2OVEaMRPSr1by6t5v8CF94HDcVUP50ovBlDk7/mNF7DQ==",
+      "notes": "Ein Handlungsfeld hat jetzt mehrere Gespräche: Nach einem Tag startet ein neues, die alten bleiben in der Auswahl. Mit „Neues Gespräch“ fängst du jederzeit frisch an."
     },
     "macos": {
       "version": "0.4.12",
