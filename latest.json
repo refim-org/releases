@@ -1,11 +1,11 @@
 {
   "refim": {
     "windows": {
-      "version": "0.4.13",
-      "url": "https://github.com/refim-org/releases/releases/download/v0.4.13/refim-windows-x64.zip",
-      "sha256": "ed6323eca4a7252445f3715b52afeaccca6a63fa56192c1e30d687d2e21b2bd9",
-      "signature": "E/VhJJOmdUbvnTXBKmNcepWVfY4n/yis1F7whhU+kj2OVEaMRPSr1by6t5v8CF94HDcVUP50ovBlDk7/mNF7DQ==",
-      "notes": "Ein Handlungsfeld hat jetzt mehrere Gespräche: Nach einem Tag startet ein neues, die alten bleiben in der Auswahl. Mit „Neues Gespräch“ fängst du jederzeit frisch an."
+      "version": "0.4.14",
+      "url": "https://github.com/refim-org/releases/releases/download/v0.4.14/refim-windows-x64.zip",
+      "sha256": "d107ef75d14ddb9ff951d5e7e839831062d53e22faba66a83482dda3a1ef15b3",
+      "signature": "7QBiDXnNhSkHiQd1MioWlZwiUZe6r49NL2Rf1BI7y4wyU3ZJkBddei/3oVYnyPtb7R8ZvEgFvm8rDTiY1OO8Cw==",
+      "notes": "Wenn ein Gespräch zu einer anderen Sitzung wird, bekommt Refi die Erfahrung der neuen Sitzung, und die Prüfung jeder Antwort achtet darauf, ob die Sitzung noch zum Gespräch passt (mit Methode 0.2.6)."
     },
     "macos": {
       "version": "0.4.12",
