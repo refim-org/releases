@@ -1,11 +1,11 @@
 {
   "refim": {
     "windows": {
-      "version": "0.4.15",
-      "url": "https://github.com/refim-org/releases/releases/download/v0.4.15/refim-windows-x64.zip",
-      "sha256": "86f6a7bfd55707f0096851ac5dff218f68201baa8853e20a4123ee4fd19e4054",
-      "signature": "KY+Kl+mhMyn43CuVzHfplqFWAQQDk1YP4CQ2pf3gurP0xVIMDrOgNvAkgF6WnPzeWOOmoaUJxpBpfByO3wd+AQ==",
-      "notes": ""
+      "version": "0.4.16",
+      "url": "https://github.com/refim-org/releases/releases/download/v0.4.16/refim-windows-x64.zip",
+      "sha256": "90d83d521bc295d15fa5cb2c24de6308a4246d4ecbd40ff4b92992251d0ade46",
+      "signature": "E7IejZ7GiqU0+4RYHlL3cyX7FJ4AE7svoKn75ttq5Nr60+NdcpUY5QX6j324hUFxLaPGwh2b5BxYtX/pgp6GDQ==",
+      "notes": "Moderator and answer check start without MCP servers - about four seconds faster per turn."
     },
     "macos": {
       "version": "0.4.12",
