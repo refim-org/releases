@@ -1,11 +1,11 @@
 {
   "refim": {
     "windows": {
-      "version": "0.4.16",
-      "url": "https://github.com/refim-org/releases/releases/download/v0.4.16/refim-windows-x64.zip",
-      "sha256": "90d83d521bc295d15fa5cb2c24de6308a4246d4ecbd40ff4b92992251d0ade46",
-      "signature": "E7IejZ7GiqU0+4RYHlL3cyX7FJ4AE7svoKn75ttq5Nr60+NdcpUY5QX6j324hUFxLaPGwh2b5BxYtX/pgp6GDQ==",
-      "notes": "Moderator and answer check start without MCP servers - about four seconds faster per turn."
+      "version": "0.4.17",
+      "url": "https://github.com/refim-org/releases/releases/download/v0.4.17/refim-windows-x64.zip",
+      "sha256": "1054bc24779019063990f50715ec25638b6d9a64caeef36ff041de99a6e85dc2",
+      "signature": "kjR1xaW4LMFYy1SDY8snZwsf3QAB4Q05OeaQFKQdy6xeQNKSgh3ok75JJrp8SPMyGs+vZaUVkUsToP7xZprWBQ==",
+      "notes": "Moderator decides mode and session; the app carries out the session switch and shows the moderator the action fields."
     },
     "macos": {
       "version": "0.4.12",
