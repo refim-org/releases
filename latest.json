@@ -8,11 +8,11 @@
       "notes": "Schneller und schlanker: Refi hält seine Prozesse offen, startet lange Gespräche frisch aus dem Record, antwortet kürzer und zeigt, was es gerade tut. Der Record bekommt Indexe nach OKF 0.3."
     },
     "macos": {
-      "version": "0.4.12",
-      "url": "https://github.com/refim-org/releases/releases/download/v0.4.12/refim-macos.zip",
-      "sha256": "e0cb30c9d6da9bdc1ba520de982071f096637ce4f901ded12c82b1a1ae829880",
-      "signature": "3Hhue+abzox05Ryq14qkkdkBKTbR9KC846bKXgGkAd2B2yWVo+NaL2qL2rXSKXo9ix5Lz4HpIGFtPlFsYjLQAQ==",
-      "notes": "Screenshots und Dateien im Chat (⌘V oder Büroklammer). Refim prüft jede Antwort von Refi, und Check-ins und Co-Designs starten mit der Erfahrung aus früheren Gesprächen."
+      "version": "0.5.0",
+      "url": "https://github.com/refim-org/releases/releases/download/v0.5.0/refim-macos.zip",
+      "sha256": "830c0103e142fd1afe70d0526541dbe05f342e088cf680af86eda552db782f0b",
+      "signature": "W1sksBxn6qzsKhAmMWKkuLjoOHFsaOgRWqrAQDcexXuQGGSYxxgvjhH63J/zJjwhp57a1Kr/F569OkjBO2wYCA==",
+      "notes": "Schneller und schlanker: Refi hält seine Prozesse offen, startet lange Gespräche frisch aus dem Record, antwortet kürzer und zeigt, was es gerade tut. Der Record bekommt Indexe nach OKF 0.3."
     }
   }
 }
