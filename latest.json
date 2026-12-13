@@ -8,11 +8,11 @@
       "notes": "Co-Design in Phasen: Refi arbeitet die erkannte Phase verbindlich ab, über jeder Antwort steht Phase und offenes Kriterium. Braucht Methode 0.4.0."
     },
     "macos": {
-      "version": "0.5.0",
-      "url": "https://github.com/refim-org/releases/releases/download/v0.5.0/refim-macos.zip",
-      "sha256": "830c0103e142fd1afe70d0526541dbe05f342e088cf680af86eda552db782f0b",
-      "signature": "W1sksBxn6qzsKhAmMWKkuLjoOHFsaOgRWqrAQDcexXuQGGSYxxgvjhH63J/zJjwhp57a1Kr/F569OkjBO2wYCA==",
-      "notes": "Schneller und schlanker: Refi hält seine Prozesse offen, startet lange Gespräche frisch aus dem Record, antwortet kürzer und zeigt, was es gerade tut. Der Record bekommt Indexe nach OKF 0.3."
+      "version": "0.5.1",
+      "url": "https://github.com/refim-org/releases/releases/download/v0.5.1/refim-macos.zip",
+      "sha256": "c13786e70245a77735547d4da1ee3b4e711246da3727382e84d5affa1f853ebd",
+      "signature": "UZ5ytayf3929ugcjBtOblp58XTY/Ibd629u54F2kFY7IU98syRlYRxSm2LFoxb4n/6UoA2UM3j33y2zSB/0mDw==",
+      "notes": "Co-Design in Phasen: Refi arbeitet die erkannte Phase verbindlich ab, über jeder Antwort steht Phase und offenes Kriterium. Braucht Methode 0.4.0."
     }
   }
 }
