@@ -1,11 +1,11 @@
 {
   "refim": {
     "windows": {
-      "version": "0.5.0",
-      "url": "https://github.com/refim-org/releases/releases/download/v0.5.0/refim-windows-x64.zip",
-      "sha256": "b8b601534c2bb6aee3fb804e881c7e3cb603152914f6e7bfad2bd1e93222809e",
-      "signature": "K0wQ9R70Q8pljzU4w2/+fjrjgKSCtXRsT5NoQiZztOg4eVoiVvHMD+3rENvBDB02NXoeC/TP/a9Prpqvzw9nCA==",
-      "notes": "Schneller und schlanker: Refi hält seine Prozesse offen, startet lange Gespräche frisch aus dem Record, antwortet kürzer und zeigt, was es gerade tut. Der Record bekommt Indexe nach OKF 0.3."
+      "version": "0.5.1",
+      "url": "https://github.com/refim-org/releases/releases/download/v0.5.1/refim-windows-x64.zip",
+      "sha256": "43ec3a224cdc13dd905c3dfa7239eda8825e6767a20e2d8dba1fca93b49fdcff",
+      "signature": "rVP4qQjv8j+ORGIoNFtxC4XIEDnc1XVtzTZU/VmK1jDcpbGEyjgFodYABl0GeVc81DAnNmWsddDCzXqoEv4BCQ==",
+      "notes": "Co-Design in Phasen: Refi arbeitet die erkannte Phase verbindlich ab, über jeder Antwort steht Phase und offenes Kriterium. Braucht Methode 0.4.0."
     },
     "macos": {
       "version": "0.5.0",
