@@ -72,8 +72,9 @@ einzelne Sitzung.
 
 - **Eine App auf deinem Rechner** – für Windows und macOS. Du
   sprichst mit Refi in Refim; im Hintergrund meldet es sich zum Check-in.
-- **Deine eigene KI.** Refi arbeitet über [Claude Code](https://code.claude.com/docs/en/setup)
-  oder [Codex](https://developers.openai.com/codex/cli) – mit deinem Abo und den
+- **Deine eigene KI.** Refi arbeitet über [Claude Code](https://code.claude.com/docs/en/setup),
+  [Codex](https://developers.openai.com/codex/cli) oder Gemini
+  ([Antigravity CLI](https://antigravity.google/docs/install?tab=cli)) – mit deinem Abo und den
   Diensten, die du dort verbunden hast, etwa Kalender oder Notion. Refim bringt
   kein eigenes Modell mit.
 - **Deine Daten bleiben bei dir.** Profil, Handlungsfelder, Lösungen und alle
@@ -90,8 +91,8 @@ einzelne Sitzung.
 
 ## Installieren
 
-**Voraussetzung:** Claude Code oder Codex ist installiert und du bist dort
-angemeldet.
+**Voraussetzung:** Claude Code, Codex oder Antigravity CLI ist installiert und
+du bist dort angemeldet.
 
 **Windows** – in PowerShell:
 
@@ -123,8 +124,9 @@ anything actually changed. Four conversations – getting to know you, retro,
 co-design and check-in – form one loop, and Refi starts the check-in on its own.
 
 Refim is an app on your computer (Windows and macOS). It works through your
-own [Claude Code](https://code.claude.com/docs/en/setup) or
-[Codex](https://developers.openai.com/codex/cli) on your own plan, keeps your
+own [Claude Code](https://code.claude.com/docs/en/setup),
+[Codex](https://developers.openai.com/codex/cli) or Gemini
+([Antigravity CLI](https://antigravity.google/docs/install?tab=cli)) on your own plan, keeps your
 record and conversations as files in a folder you choose, and follows an open
 method: [refim-org/Refi](https://github.com/refim-org/Refi). A Refim coach can
 join if you invite one; their messages are end-to-end encrypted.
