@@ -1,11 +1,11 @@
 {
   "refim": {
     "windows": {
-      "version": "0.5.1",
-      "url": "https://github.com/refim-org/releases/releases/download/v0.5.1/refim-windows-x64.zip",
-      "sha256": "43ec3a224cdc13dd905c3dfa7239eda8825e6767a20e2d8dba1fca93b49fdcff",
-      "signature": "rVP4qQjv8j+ORGIoNFtxC4XIEDnc1XVtzTZU/VmK1jDcpbGEyjgFodYABl0GeVc81DAnNmWsddDCzXqoEv4BCQ==",
-      "notes": "Co-Design in Phasen: Refi arbeitet die erkannte Phase verbindlich ab, über jeder Antwort steht Phase und offenes Kriterium. Braucht Methode 0.4.0."
+      "version": "0.6.0",
+      "url": "https://github.com/refim-org/releases/releases/download/v0.6.0/refim-windows-x64.zip",
+      "sha256": "e739fb7ed8f61586516c15fb429b4b59848bd609902046dbbfad2b6a68253aac",
+      "signature": "MmoHH7/hSHvD46Ny91IuR1zLrYnKGazb+pizinj47kHYbRZyHL4BPPS1UhCxLJvjXn4sPzthhpGH/PGUZFtICw==",
+      "notes": "Gemini als dritte KI, über Antigravity CLI. Freigaben im Gespräch: Braucht eine Aktion dein OK, zeigt Refi genau, was passieren würde, und du erlaubst es oder lehnst ab (Claude Code und Gemini)."
     },
     "macos": {
       "version": "0.5.1",
